@@ -237,5 +237,5 @@ You can also open the notebook in Google Colab with the badge at the top. The no
 
 ## Author
 
-**Your Name**
+**Sayali Lohokare**
 GitHub: [@sayali-lohokare](https://github.com/sayali-lohokare)
