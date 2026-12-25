@@ -198,7 +198,7 @@ guess = play(final, question_cols)   # type: yes, no or dk
 
 ## My learnings
 
-I wrote a lesson-by-lesson Q&A while building this project, covering each step from loading the data to the game loop, in my own words: [My_learnings_from_project.pdf](My learnings from project.pdf)
+I wrote a lesson-by-lesson Q&A while building this project, covering each step from loading the data to the game loop, in my own words: [My_learnings_from_project.pdf](My_learnings_from_project.pdf)
 
 ## Ideas for improvement
 
@@ -213,6 +213,7 @@ I wrote a lesson-by-lesson Q&A while building this project, covering each step f
 cricket-akinator/
 ├── README.md
 ├── requirements.txt
+├── My_learnings_from_project.pdf   # lesson-wise questions and answers
 ├── Guess_the_Cricketer.ipynb   # cleaning, model, results and the game
 ├── data/
 │   ├── Fact_Sheet.csv          # 30 cricketers x 20 questions + source_url
