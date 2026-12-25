@@ -196,6 +196,10 @@ guess = play(final, question_cols)   # type: yes, no or dk
 - The tree treats "Don't know" as the number 0.5, and some nodes send it the same way as "No".
 - The game only knows these 30 cricketers.
 
+## My learnings
+
+I wrote a lesson-by-lesson Q&A while building this project, covering each step from loading the data to the game loop, in my own words: [My_learnings_from_project.pdf](My_learnings_from_project.pdf)
+
 ## Ideas for improvement
 
 - Add country questions such as "Is the player Australian?" and "Is the player English?". The only country question today is `is_indian`, so the 11 non-Indian players are separated mainly by role.
