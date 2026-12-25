@@ -198,7 +198,7 @@ guess = play(final, question_cols)   # type: yes, no or dk
 
 ## My learnings
 
-I wrote a lesson-by-lesson Q&A while building this project, covering each step from loading the data to the game loop, in my own words: [My_learnings_from_project.pdf](My_learnings_from_project.pdf)
+I wrote a lesson-by-lesson Q&A while building this project, covering each step from loading the data to the game loop, in my own words: [My learnings from project (PDF)](My%20learnings%20from%20project.pdf)
 
 ## Ideas for improvement
 
